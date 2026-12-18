@@ -63,93 +63,85 @@
 <body>
   <div class="container">
     <h1>Privacy Policy</h1>
-    <span class="last-updated">Last updated: May 28, 2026</span>
+    <span class="last-updated">Last updated: December 18, 2026</span>
 
     <p>
       This Privacy Policy applies to the <strong>Cast Control - Miracast to TV</strong> application (the "Application")
-      created by <strong>Krishnaprasanth</strong> ("Service Provider", "we", "us", or "our").
+      created by <strong>Krishnaprasanth</strong> ("NeuraCircuit Dev", "Service Provider", "we", "us", or "our").
       This service is provided "AS IS".
     </p>
 
     <h2>1. Information We Process</h2>
-    <p>The Application is a local screen-casting utility. Most casting operations run on your device and local network.</p>
+    <p>The Application is a local wireless screen-casting utility. Core casting operations run on your device and local Wi-Fi Direct connection.</p>
     <p>The Application may process the following categories of information:</p>
     <ul>
-      <li><strong>Device and session data:</strong> device model, Android version, app version, session state, codec and transport diagnostics.</li>
-      <li><strong>Network discovery data:</strong> nearby display discovery details (for example Wi-Fi Direct peer metadata needed for connection flow).</li>
-      <li><strong>Casting configuration:</strong> selected resolution, frame rate, bitrate, latency mode, transport mode, and other local settings.</li>
-      <li><strong>Purchase entitlement state:</strong> ad-removal and premium entitlement status from Google Play Billing, including subscription status and renewal events (we do not receive payment card details).</li>
-      <li><strong>Bug reports and feedback:</strong> if you choose to submit a bug report or feedback using the in-app form, the submission includes the message you write, your email address (if provided), device model, Android version, app version, current session state, and a short log of recent app events. Submission is entirely optional and initiated only by you.</li>
-      <li><strong>Anonymous usage analytics and crash reports (opt-in only):</strong> if you choose to enable analytics during onboarding or in Settings → Privacy, we collect anonymous data about how you interact with the app (such as which features you use, session events, and cast quality settings) and non-identifying crash and error reports. This data contains no personal information, no screen content, no precise location, and no advertising identifiers. Collection is off by default and only enabled with your explicit consent.</li>
+      <li><strong>Device, casting, and diagnostic data:</strong> Android SDK version, app version, casting configuration (resolution, frame rate, bitrate, latency mode, transport mode), session state, and codec/transport performance metrics stored locally on your device.</li>
+      <li><strong>Network discovery data:</strong> nearby Wi-Fi Direct display discovery details used locally to find and connect to compatible Miracast receivers.</li>
+      <li><strong>Purchase entitlement state:</strong> Pro unlock and subscription status verified via Google Play Billing (including one-time lifetime access, monthly/yearly subscriptions, and eligible free trials). We do not receive payment card details.</li>
+      <li><strong>Bug reports and feedback (optional):</strong> if you choose to submit a bug report or feedback using the in-app form, the submission includes the feedback type you select, the description you write, your email address, whether we may contact you, and — only if you choose to attach one — a diagnostic log file containing app version, Android SDK version, session status, and app-level session/stream events (with IP addresses scrubbed and no screen content). Submission is optional and initiated only by you.</li>
+      <li><strong>Anonymous usage analytics and crash reports (opt-in only):</strong> if you choose to enable analytics during onboarding or in Settings &rarr; Privacy, Firebase collects non-identifying app interaction events, cast quality settings, crash/error reports, a non-advertising Firebase app-instance identifier, and coarse approximate location (general country/city region derived automatically by Google servers from the network IP address before masking the IP). This data contains no screen content, no GPS or precise location, and no Advertising IDs. Collection is off by default and enabled only with your explicit consent.</li>
     </ul>
 
     <h2>2. Permissions and Why They Are Needed</h2>
     <ul>
-      <li><strong>Nearby devices / location-related access (Android-dependent):</strong> used to discover compatible displays.</li>
-      <li><strong>Screen capture permission:</strong> required only when you start casting.</li>
-      <li><strong>Audio capture permission:</strong> used to include system audio when supported by your device and receiver.</li>
+      <li><strong>Nearby devices / location-related access (Android-dependent):</strong> used strictly on-device to discover compatible Miracast displays over Wi-Fi Direct (required by Android 10&ndash;12 OS Wi-Fi scanning; not requested on Android 13+). The app never reads GPS coordinates and never transmits device location permission data off-device or uses it for advertising.</li>
+      <li><strong>Screen capture permission:</strong> required only when you start casting to mirror your display locally to your selected receiver. Screen content is never recorded, uploaded, or stored by us.</li>
+      <li><strong>Audio capture permission (optional):</strong> used during casting to stream supported system/app audio locally to your receiver.</li>
+      <li><strong>Notifications permission (optional):</strong> used to show active cast controls and session status notifications.</li>
     </ul>
 
     <h2>3. How We Use Data</h2>
     <ul>
-      <li>Discover nearby displays and establish casting sessions.</li>
-      <li>Apply your selected quality and transport settings.</li>
-      <li>Show diagnostics and session stats in the app UI.</li>
-      <li>Validate and restore paid feature entitlements through Google Play Billing.</li>
-      <li>Improve app reliability through local diagnostics and user-reported issues.</li>
+      <li>Discover nearby Miracast displays and establish casting sessions.</li>
+      <li>Apply your selected quality, latency, and transport settings.</li>
+      <li>Show live stream diagnostics and session stats locally in the app UI.</li>
+      <li>Validate and restore paid Pro entitlements through Google Play Billing.</li>
+      <li>Investigate user-submitted feedback and (when opted in) improve stability and device compatibility.</li>
     </ul>
 
     <h2>4. Local Processing and Storage</h2>
     <p>
       Cast Control - Miracast to TV performs core casting and session handling locally on your device.
-      App preferences and local session-related state are stored on-device.
-      When you opt in to analytics, anonymous usage and crash data is transmitted to Firebase (Google LLC) servers as described in Section 5.
+      App preferences and diagnostic logs are stored on-device (diagnostic history is automatically pruned after 7 days or 20 MB, whichever comes first).
+      When you opt in to analytics, anonymous usage and crash data is transmitted over encrypted HTTPS to Firebase (Google LLC) servers as described in Section 5.
     </p>
 
     <h2>5. Network and Service Providers</h2>
     <p>The Application may communicate with:</p>
     <ul>
-      <li><strong>Google Play Billing</strong> for purchase flow and entitlement restoration.<br />
+      <li><strong>Google Play Billing &amp; Google Play Services</strong> for purchase flow, subscription management, in-app updates, and entitlement restoration.<br />
         <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
-      <li><strong>Local network devices</strong> (such as casting receivers) required for casting setup and streaming.</li>
-      <li><strong>Our feedback service</strong> receives the data described above only when you explicitly submit a bug report or feedback via the in-app form. No data is sent automatically.</li>
-      <li><strong>Google AdMob (Google LLC)</strong> used to deliver in-app ads for ad-supported access.<br />
-        <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">How Google uses data in AdMob</a></li>
-      <li><strong>Firebase Analytics (Google LLC)</strong> used to collect anonymous usage data when you have opted in. Data is processed under Google's privacy terms.<br />
+      <li><strong>Local Wi-Fi Direct / Miracast receivers</strong> required to negotiate and stream casting sessions locally.</li>
+      <li><strong>Our feedback service</strong> receives the form fields and optional diagnostic log described above over HTTPS only when you explicitly submit feedback or a bug report in-app. No feedback data is sent automatically.</li>
+      <li><strong>Firebase Analytics (Google LLC)</strong> used to collect non-identifying usage data only when you have opted in.<br />
         <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Information</a></li>
-      <li><strong>Firebase Crashlytics (Google LLC)</strong> used to collect non-identifying crash and error reports when you have opted in, to help us diagnose and fix issues faster.<br />
+      <li><strong>Firebase Crashlytics (Google LLC)</strong> used to collect non-identifying crash and error reports only when you have opted in.<br />
         <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy Information</a></li>
     </ul>
 
     <h2>6. Advertising</h2>
     <p>
-      If you use an ad-supported experience, ads may be served through Google AdMob.
-      AdMob may use device identifiers (including advertising identifiers), approximate location signals,
-      and app interaction data to deliver, measure, and improve ads.
-    </p>
-    <p>
-      You can manage ad personalization in your Google account and device privacy settings.
-      You can stop ad delivery in this app by purchasing ad removal where offered.
+      The current version of Cast Control - Miracast to TV does <strong>not</strong> display third-party ads and does <strong>not</strong> access device Advertising IDs or Privacy Sandbox AdServices APIs.
+      If advertising is ever introduced in a future release, this Privacy Policy will be updated beforehand.
     </p>
 
     <h2>7. Data Sharing</h2>
     <p>
-      We do not sell personal data. We share data only with providers needed for app operation
-      (for example Google Play Billing and Google AdMob).
+      We do not sell personal data. Data is shared only with providers needed to operate the features you use
+      (Google Play Billing for purchases, our feedback service when you submit support requests, and Google Firebase Analytics/Crashlytics only when you opt in).
     </p>
 
     <h2>8. Retention and Deletion</h2>
     <ul>
-      <li><strong>Local app data:</strong> remove by clearing app data or uninstalling the app.</li>
+      <li><strong>Local app data &amp; logs:</strong> automatically pruned after 7 days or 20 MB, or removable anytime via the Stats &rarr; Logs screen, Android app storage settings, or by uninstalling the app.</li>
       <li><strong>Purchase records:</strong> handled by Google Play.</li>
-      <li><strong>Support data:</strong> retained only as needed for support and legal compliance.</li>
-      <li><strong>Analytics and crash data:</strong> if you disable analytics in Settings → Privacy, collection stops immediately and locally stored analytics data on your device is cleared. Data already transmitted to Firebase servers is retained according to Google's standard retention periods — up to 14 months for Firebase Analytics event data and 90 days for Crashlytics crash reports — after which Google deletes it automatically. To request earlier deletion of your data, contact us at <strong>neuracircuitdev@gmail.com</strong> and we will submit a deletion request through the Firebase console on your behalf.</li>
+      <li><strong>Support &amp; feedback data:</strong> retained only as long as needed to investigate and respond to your request or meet legal obligations. To request deletion of a submitted support message or email, contact <strong>neuracircuitdev@gmail.com</strong>.</li>
+      <li><strong>Analytics and crash data:</strong> if you disable analytics in Settings &rarr; Privacy, collection stops immediately and locally cached analytics data is cleared. Data already transmitted to Firebase servers is retained according to Google's standard retention periods &mdash; up to 14 months for Firebase Analytics event data and 90 days for Crashlytics crash reports &mdash; after which Google deletes it automatically. To request earlier deletion, contact us at <strong>neuracircuitdev@gmail.com</strong> and we will submit a deletion request through the Firebase console on your behalf.</li>
     </ul>
 
     <h2>9. Children's Privacy</h2>
     <p>
-      The Application is not directed to children under 13, and we do not knowingly collect personal information
-      from children under 13.
+      The Application is not directed to children under 13 (or the minimum digital consent age in your jurisdiction), and we do not knowingly collect personal information from children.
     </p>
 
     <h2>10. Changes to This Privacy Policy</h2>
@@ -159,7 +151,7 @@
 
     <h2>11. Contact Us</h2>
     <p>
-      If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at
+      If you have any questions or requests regarding this Privacy Policy, please contact us at
       <strong>neuracircuitdev@gmail.com</strong>
     </p>
   </div>
