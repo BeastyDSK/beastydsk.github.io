@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy - Mind Games</title>
+  <title>Privacy Policy - BrainKit</title>
   <style>
     :root {
       --bg-color: #f9fafb;
@@ -76,32 +76,34 @@
 <body>
   <div class="container">
     <h1>Privacy Policy</h1>
-    <span class="last-updated">Last updated: June 7, 2026 &middot; Effective: June 7, 2026</span>
-    <span class="version">Version 1.1</span>
+    <span class="last-updated">Last updated: December 20, 2026 &middot; Effective: December 20, 2026</span>
+    <span class="version">Version 1.2</span>
 
     <p>
-      This Privacy Policy applies to the <strong>Mind Games</strong> application
+      This Privacy Policy applies to the <strong>BrainKit</strong> (formerly
+      Mind Games) application
       (the "Application") created by <strong>Krishnaprasanth</strong>
       ("Service Provider", "we", "us", or "our"), an individual operating as a sole
       proprietor based in Tamil Nadu, India. This service is provided "AS IS".
     </p>
     <p>
-      Mind Games is a daily puzzle application offering five short puzzles per day
-      (Word, Sudoku, Math Sprint, Memory Tiles, Logic Riddle) with a local
-      day-streak counter. The Application does not require account sign-up, and we
-      operate no backend servers that store your personal data.
+      BrainKit is a daily puzzle application offering five short puzzles per day
+      (Word, Sudoku, Math Sprint, Memory Tiles, Logic Riddle), plus Arcade
+      practice, the Vault archive, Brain XP, and a local day-streak counter.
+      The Application does not require account sign-up, and we operate no
+      backend servers that store your personal data.
     </p>
 
     <h2>1. Information We Process</h2>
     <p>The Application may process the following categories of information:</p>
     <ul>
       <li><strong>Gameplay data (stored only on your device):</strong> puzzle completions, scores, best results, and your day streak. Never transmitted to our servers.</li>
-      <li><strong>App preferences (stored only on your device):</strong> your premium status, ad preference, and notification / sound / haptic settings.</li>
+      <li><strong>App preferences (stored only on your device):</strong> your purchase / VIP status cache, ad preference, optional reporting opt-in, and notification / sound / haptic settings.</li>
       <li><strong>Advertising identifiers and signals:</strong> Google Advertising ID, IP address, coarse / approximate location inferred from IP, and ad interaction data, processed by Google AdMob to deliver and measure ads. Subject to your consent choice (see Section 4).</li>
-      <li><strong>Purchase state:</strong> the result of the one-time "Remove Ads" purchase, received from Google Play Billing. Payment card details are handled entirely by Google and are not visible to us.</li>
+      <li><strong>Purchase and subscription state:</strong> the entitlement status of the one-time "Remove Ads" purchase and the optional auto-renewing "VIP Pass" subscription, received from Google Play Billing (including active, pending, cancelled, or expired status). Payment card, billing, and banking details are handled entirely by Google and are not visible to us.</li>
       <li><strong>Consent state:</strong> your GDPR / CCPA consent choice, stored only on your device by the consent management library.</li>
-      <li><strong>Analytics events (processed by Firebase Analytics):</strong> anonymized in-app events such as puzzle started, puzzle completed, streak updated, hint used, ad watched, and in-app purchase events. Firebase also automatically collects device model, OS version, app version, coarse country, language, session duration, and first-open timestamp — all anonymized and aggregated. Collection is enabled or disabled based on your consent choice (see Section 4).</li>
-      <li><strong>Crash and stability reports (processed by Firebase Crashlytics):</strong> if the Application crashes or produces an ANR, Crashlytics automatically captures a stack trace along with device model, OS version, app version, and the state of the Application at the time of the crash. No personally identifiable information is intentionally included in these reports. Collection is enabled or disabled based on your consent choice (see Section 4).</li>
+      <li><strong>Analytics events (processed by Firebase Analytics):</strong> anonymized in-app events such as puzzle started, puzzle completed, streak updated, hint used, ad watched, and in-app purchase events. Firebase also automatically collects device model, OS version, app version, coarse country, language, session duration, and first-open timestamp — all anonymized and aggregated. Collection is disabled by default and only runs if you explicitly opt in via Settings &rarr; Optional reporting (separate from advertising consent in Section 4).</li>
+      <li><strong>Crash and stability reports (processed by Firebase Crashlytics):</strong> if the Application crashes or produces an ANR, Crashlytics automatically captures a stack trace along with device model, OS version, app version, and the state of the Application at the time of the crash. No personally identifiable information is intentionally included in these reports. Collection is disabled by default and only runs if you explicitly opt in via Settings &rarr; Optional reporting (separate from advertising consent in Section 4).</li>
     </ul>
 
     <h2>2. How We Use Data</h2>
@@ -109,10 +111,10 @@
       <li>Run daily puzzles, track your local day streak, and display your puzzle history.</li>
       <li>Show two daily local reminder notifications (a morning "puzzles ready" reminder and an evening "streak at risk" reminder). Notifications are generated on your device and are not delivered through any push service.</li>
       <li>Show ads through Google AdMob (banner, interstitial, and rewarded video) when ads are enabled for your install.</li>
-      <li>Process the "Remove Ads" in-app purchase through Google Play Billing and remember the result on your device.</li>
+      <li>Process the one-time "Remove Ads" purchase and the optional "VIP Pass" auto-renewing subscription through Google Play Billing, and maintain your entitlement status on your device.</li>
       <li>Check for app updates and surface the Play Store review prompt through Google Play Core services.</li>
-      <li>Collect anonymized usage analytics through Firebase Analytics to understand how the Application is used and improve it over time (subject to your consent choice).</li>
-      <li>Collect anonymized crash and stability reports through Firebase Crashlytics to identify and fix bugs (subject to your consent choice).</li>
+      <li>Collect anonymized usage analytics through Firebase Analytics to understand how the Application is used and improve it over time (only if you explicitly opt in via Settings &rarr; Optional reporting).</li>
+      <li>Collect anonymized crash and stability reports through Firebase Crashlytics to identify and fix bugs (only if you explicitly opt in via Settings &rarr; Optional reporting).</li>
     </ul>
 
     <h2>3. Lawful Bases for Processing (EEA / UK)</h2>
@@ -124,11 +126,11 @@
         <tr><td>Showing local reminder notifications</td><td>Consent (Art. 6(1)(a)) &mdash; granted via the system notification permission, which you may revoke at any time.</td></tr>
         <tr><td>Serving personalized ads via Google AdMob</td><td>Consent (Art. 6(1)(a)) &mdash; obtained through the in-app consent form.</td></tr>
         <tr><td>Serving non-personalized ads where personalization is declined</td><td>Legitimate interests (Art. 6(1)(f)) &mdash; supporting a free, ad-funded version of the Application, balanced against your privacy interests.</td></tr>
-        <tr><td>Processing the "Remove Ads" purchase</td><td>Performance of a contract (Art. 6(1)(b)).</td></tr>
+        <tr><td>Processing the "Remove Ads" purchase and "VIP Pass" subscription</td><td>Performance of a contract (Art. 6(1)(b)).</td></tr>
         <tr><td>Checking for app updates and surfacing the review prompt</td><td>Legitimate interests (Art. 6(1)(f)) &mdash; keeping the Application secure, up to date, and improving over time.</td></tr>
         <tr><td>Recording your consent choice</td><td>Legal obligation (Art. 6(1)(c)) &mdash; required to demonstrate compliance with ePrivacy / GDPR rules.</td></tr>
-        <tr><td>Collecting anonymized analytics events via Firebase Analytics</td><td>Consent (Art. 6(1)(a)) &mdash; collection is enabled only when your consent choice allows it (same gate as advertising).</td></tr>
-        <tr><td>Collecting anonymized crash reports via Firebase Crashlytics</td><td>Consent (Art. 6(1)(a)) &mdash; collection is enabled only when your consent choice allows it (same gate as advertising).</td></tr>
+        <tr><td>Collecting anonymized analytics events via Firebase Analytics</td><td>Consent (Art. 6(1)(a)) &mdash; disabled by default and enabled only when you explicitly opt in via Settings &rarr; Optional reporting.</td></tr>
+        <tr><td>Collecting anonymized crash reports via Firebase Crashlytics</td><td>Consent (Art. 6(1)(a)) &mdash; disabled by default and enabled only when you explicitly opt in via Settings &rarr; Optional reporting.</td></tr>
       </tbody>
     </table>
 
@@ -160,7 +162,7 @@
     <h3>In-App Purchases</h3>
     <ul>
       <li>
-        <strong>Google Play Billing</strong> &mdash; processes the one-time "Remove Ads" purchase. All payment information is handled by Google; we receive only the entitlement / purchase token used to verify and unlock the feature.<br />
+        <strong>Google Play Billing</strong> &mdash; processes the one-time "Remove Ads" purchase and the optional auto-renewing "VIP Pass" subscription. All payment information is handled by Google; we receive only the entitlement / purchase token used to verify and unlock features.<br />
         <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>
       </li>
     </ul>
@@ -168,12 +170,12 @@
     <h3>Analytics &amp; Crash Reporting</h3>
     <ul>
       <li>
-        <strong>Firebase Analytics (Google LLC)</strong> &mdash; collects anonymized usage events (e.g. puzzle started, puzzle completed, streak updated, ad watched, in-app purchase) and automatically collected device/session metadata (device model, OS version, app version, coarse country, language, session duration, first-open timestamp). All data is aggregated and anonymized. Collection is gated on your consent choice.<br />
+        <strong>Firebase Analytics (Google LLC)</strong> &mdash; collects anonymized usage events (e.g. puzzle started, puzzle completed, streak updated, ad watched, in-app purchase) and automatically collected device/session metadata (device model, OS version, app version, coarse country, language, session duration, first-open timestamp). All data is aggregated and anonymized. Disabled by default; collection only runs if you explicitly opt in via Settings &rarr; Optional reporting.<br />
         <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a> &middot;
         <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>
       </li>
       <li>
-        <strong>Firebase Crashlytics (Google LLC)</strong> &mdash; automatically captures crash reports and ANR reports, including stack traces, device model, OS version, and app version. No personally identifiable information is intentionally included. Collection is gated on your consent choice.<br />
+        <strong>Firebase Crashlytics (Google LLC)</strong> &mdash; automatically captures crash reports and ANR reports, including stack traces, device model, OS version, and app version. No personally identifiable information is intentionally included. Disabled by default; collection only runs if you explicitly opt in via Settings &rarr; Optional reporting.<br />
         <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a> &middot;
         <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>
       </li>
@@ -219,8 +221,8 @@
 
     <h2>8. Local Data and Backups</h2>
     <p>
-      All gameplay data and preferences are stored on your device. Your premium
-      purchase status is intentionally excluded from Android cloud backup and
+      All gameplay data and preferences are stored on your device. Your purchase
+      and VIP status cache is intentionally excluded from Android cloud backup and
       device-to-device transfer, so that paid features are not restored on an
       unrelated install or device.
     </p>
@@ -270,19 +272,19 @@
           <td>Reset or delete your Advertising ID in Android Settings &gt; Privacy &gt; Ads.</td>
         </tr>
         <tr>
-          <td>Purchase records (held by Google Play)</td>
-          <td>Retained by Google Play for as long as the purchase remains active in your Google account.</td>
-          <td>Managed through your Google account; entitlement queries handled by Google Play.</td>
+          <td>Purchase and subscription records (held by Google Play)</td>
+          <td>Retained by Google Play in accordance with Google's billing and account policies while your purchase or subscription exists in your Google account.</td>
+          <td>Managed through your Google account (Google Play Store &rarr; Payments and subscriptions); entitlement queries are handled by Google Play.</td>
         </tr>
         <tr>
           <td>Analytics events and device metadata (held by Firebase Analytics / Google)</td>
           <td>Per <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase's data retention policies</a>. Default event-level retention is 2 months; user-level retention is up to 14 months, configurable by us in the Firebase console.</td>
-          <td>Opt out by declining the consent form, or reset your Advertising ID in Android Settings &gt; Privacy &gt; Ads. Reinstalling the Application generates a new Firebase Installation ID.</td>
+          <td>Turn off Settings &rarr; Optional reporting at any time, or reset your Advertising ID in Android Settings &gt; Privacy &gt; Ads. Reinstalling the Application generates a new Firebase Installation ID.</td>
         </tr>
         <tr>
           <td>Crash reports (held by Firebase Crashlytics / Google)</td>
           <td>Per <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase's data retention policies</a>. Crash data is retained for 90 days by default.</td>
-          <td>Opt out by declining the consent form. Crashlytics collection is disabled when consent is not granted.</td>
+          <td>Turn off Settings &rarr; Optional reporting at any time. Crashlytics collection is disabled by default when you have not opted in.</td>
         </tr>
       </tbody>
     </table>
