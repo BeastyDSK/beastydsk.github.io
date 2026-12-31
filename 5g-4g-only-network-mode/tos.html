@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terms of Service - 5G/4G Only Network Mode</title>
+    <title>Terms of Service - 5G/4G Only: Force Network Mode</title>
     <style>
         :root {
             --bg-color: #f9fafb;
@@ -57,7 +57,13 @@
         ul { padding-left: 20px; }
         li { margin-bottom: 0.8rem; }
         a { color: var(--accent-color); text-decoration: none; font-weight: 500; }
-        a:hover { text-decoration: underline; }
+        a:hover, a:focus-visible { text-decoration: underline; }
+        a { overflow-wrap: anywhere; }
+        @media (max-width: 520px) {
+            body { padding: 10px; }
+            .container { padding: 20px; }
+            h1 { font-size: 1.8rem; }
+        }
         
         .last-updated {
             font-size: 0.875rem;
@@ -82,9 +88,9 @@
 
 <div class="container">
     <h1>Terms of Service</h1>
-    <span class="last-updated">Last updated: December 18, 2026</span>
+    <span class="last-updated">Last updated: December 31, 2026</span>
 
-    <p>By downloading or using <strong>5G/4G Only Network Mode</strong> (the "Application"), you agree to these Terms of Service. The Application is created and maintained by <strong>Krishnaprasanth</strong> ("Service Provider", "we", "us", or "our").</p>
+    <p>By downloading or using <strong>5G/4G Only: Force Network Mode</strong> (the "Application", also called 5G/4G Only Network Mode in the app), you agree to these Terms of Service. The Application is created and maintained by <strong>Krishnaprasanth D V of NeuraCircuit Dev</strong> ("Service Provider", "we", "us", or "our").</p>
 
     <h2>1. Use of the Application</h2>
     <p>The Application helps you open your device’s network settings, monitor network speeds, and run speed tests. You choose your preferred network mode in Android’s system menu.</p>
@@ -104,19 +110,19 @@
 
     <h2>3. Speed Tests and Data Usage</h2>
     <p>Speed tests use Measurement Lab (M-Lab) and the NDT7 protocol. Results reflect network conditions at the time of the test and may vary. Tests upload and download data, which may count toward your data allowance and incur charges under your carrier’s plan.</p>
-    <p>When you run a test, M-Lab publishes your public IP address and test results in a public research dataset. You can revoke speed test consent in Settings. This affects future tests and does not remove previously published data.</p>
+    <p>When you run a test, M-Lab publishes your public IP address and test results in a public research dataset. M-Lab retains the data indefinitely. You can revoke speed test consent in Settings so the app asks again before another test. This does not remove previously published data. Viewing live speeds does not start an M-Lab test.</p>
     <p>For more information, please review our <a href="privacy-policy.html">Privacy Policy</a> and the <a href="https://www.measurementlab.net/privacy/">M-Lab Privacy Policy</a>.</p>
 
     <h2>4. Advertising and In-App Purchases</h2>
-    <p>The Application displays advertisements. You can remove ads permanently with an optional one-time purchase.</p>
+    <p>The free version may show banners and full-screen ads. Where offered, you can choose to watch a rewarded ad to access advanced methods. Availability depends on your device, connection and ad availability. Watching an ad does not purchase Pro.</p>
     <ul>
-        <li><strong>Billing:</strong> Google Play displays the price before you confirm and processes the purchase.</li>
-        <li><strong>Restoring a purchase:</strong> If you have already paid to remove ads, select “Restore purchase” in the Application to check your purchase status.</li>
-        <li><strong>Refunds:</strong> Refunds are subject to Google Play policies and applicable law.</li>
+        <li>The optional <strong>one-time Pro purchase</strong> removes in-app ads and gives direct access to available advanced methods. Google Play shows the price before confirmation and processes payment. Pending payments must complete before Pro unlocks. Pro cannot make an unsupported Android menu available.</li>
+        <li>To restore Pro, connect to the internet, use the Google Play account that made the purchase and select <strong>Restore purchase</strong>. The app may check ownership and acknowledge completed purchases in the background.</li>
+        <li>Refunds follow <a href="https://support.google.com/googleplay/answer/2479637">Google Play’s refund policies</a> and applicable law. Access can end if the purchase is refunded or revoked.</li>
     </ul>
 
     <h2>5. Feedback and Device Reports</h2>
-    <p>When submitting feedback or a device report, you provide an email address and a description. You may also attach a screenshot. We may use your email address to follow up on your report.</p>
+    <p>Feedback is optional. Reports include your email address, report type, description, app identifier and version, Android version, and device manufacturer and model. You may attach a screenshot. We may send a receipt or follow up by email. See our <a href="privacy-policy.html#delete-data">Privacy Policy</a> for retention and deletion requests.</p>
     <p>Only submit content you have the right to share. Do not include abusive or unlawful content, malicious files, or unnecessary personal information. Check screenshots for sensitive details before sending them.</p>
 
     <h2>6. Intellectual Property</h2>

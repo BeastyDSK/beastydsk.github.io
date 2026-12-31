@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - 5G/4G Only Network Mode</title>
+    <title>Privacy Policy - 5G/4G Only: Force Network Mode</title>
     <style>
         :root {
             --bg-color: #f9fafb;
@@ -57,7 +57,13 @@
         ul { padding-left: 20px; }
         li { margin-bottom: 0.8rem; }
         a { color: var(--accent-color); text-decoration: none; font-weight: 500; }
-        a:hover { text-decoration: underline; }
+        a:hover, a:focus-visible { text-decoration: underline; }
+        a { overflow-wrap: anywhere; }
+        @media (max-width: 520px) {
+            body { padding: 10px; }
+            .container { padding: 20px; }
+            h1 { font-size: 1.8rem; }
+        }
         
         .last-updated {
             font-size: 0.875rem;
@@ -82,106 +88,57 @@
 
 <div class="container">
     <h1>Privacy Policy</h1>
-    <span class="last-updated">Last updated: December 18, 2026</span>
+    <span class="last-updated">Last updated: December 31, 2026</span>
 
-    <p>This Privacy Policy applies to the <strong>5G/4G Only Network Mode</strong> app (hereby referred to as "Application") created by <strong>Krishnaprasanth</strong> (hereby referred to as "Service Provider"). This service is intended for use "AS IS".</p>
+    <p>Krishnaprasanth D V (NeuraCircuit Dev) provides <strong>5G/4G Only: Force Network Mode</strong>, also called <strong>5G/4G Only Network Mode</strong> in the app. You can open Android network settings and view live speeds without creating an account, sending feedback or running a speed test.</p>
+    <p><a href="#choices">Privacy controls</a> · <a href="#delete-data">Request data deletion</a> · <a href="tos.html">Terms of Service</a></p>
 
-    <h2>1. Network Diagnostic Tests (NDT7) & M-Lab</h2>
+    <h2>1. Network settings and live speeds</h2>
+    <p>The app checks which Android settings screens your device can open. You choose any network mode in Android. The live speed display uses changes in device-wide byte counters on your phone. It does not read the contents of your messages or web traffic.</p>
+    <p>The app saves preferences such as language, the optional boot reminder, privacy choices, ad frequency counters and the last known Pro status on your device. The boot reminder displays a notification after restart if enabled and permitted.</p>
+
+    <h2>2. Optional speed tests</h2>
     <div class="notice-box">
-        <strong>⚠️ Critical Notice Regarding Speed Test Data</strong>
-        This Application runs network performance tests (Speed Tests) using the <strong>NDT7 protocol</strong> maintained by <strong>Measurement Lab (M-Lab)</strong>.
+        <strong>Your IP address and test results become public</strong>
+        Running a speed test sends your public IP address, test time and network measurements to Measurement Lab (M-Lab). M-Lab publishes test data for research and retains it indefinitely. Skip the test if you do not want this information published.
     </div>
-    <p>When you run a speed test in this Application, the test is conducted between your device and an M-Lab server. M-Lab collects specific data to promote scientific research on Internet performance.</p>
-    
-    <h3>What is collected by M-Lab?</h3>
+    <p>The test uses M-Lab’s NDT7 service. M-Lab uses your IP address to help select a nearby server and may infer an approximate location. The test transfers data to measure download and upload speeds. It is separate from the live speed display.</p>
+    <p>Revoking consent makes the app ask again before another test. We cannot remove data already published by M-Lab. See <a href="https://www.measurementlab.net/privacy/">M-Lab’s privacy policy</a> for how to contact M-Lab about your rights and its verification process.</p>
+
+    <h2>3. Feedback and device reports</h2>
+    <p>Sending a report is optional. If you send one, the app submits your email address, report type, message, app identifier and version, Android version, device manufacturer and model to our support service over HTTPS. If you attach a screenshot, it sends the file and filename too. Remove sensitive details before attaching an image.</p>
+    <p>Our support service routes the report and attachments to our Slack workspace. Our email provider may deliver a receipt or a reply. We use this information to investigate issues, respond to you and improve compatibility. A report may reach us even if an attachment upload fails.</p>
+    <p>The app can record feedback steps, error categories and whether you attached a screenshot. It does not include your email address, message, filename or image in its custom Analytics events or Crashlytics keys.</p>
+
+    <h2>4. App analytics and crash reporting</h2>
+    <p>When enabled, <a href="https://firebase.google.com/policies/analytics">Google Analytics for Firebase</a> helps us understand which features people use and where they encounter problems. Events can include screen visits, button taps, language changes, speed test stages, ad interactions, purchase and restore outcomes, visit group and free or Pro status. Google may process app instance identifiers, device information and approximate location derived from IP addresses.</p>
+    <p><a href="https://firebase.google.com/support/privacy">Firebase Crashlytics</a> helps us investigate crashes and non-fatal errors. It processes an installation identifier, stack traces, app and device details, and recent app state such as the current screen or last action. Analytics breadcrumbs may be included when available. Crash reporting operates separately from the App analytics switch.</p>
+
+    <h2>5. Advertising and purchases</h2>
+    <p>The free version can show banners, interstitials and optional rewarded ads. We use Google AdMob and Unity Ads. Depending on your region, settings and the ad provider, these services may collect or share IP addresses, approximate location, advertising and other device or user identifiers, app usage, ad interactions, purchase history and diagnostics. They use this information to serve and measure ads, personalize them where permitted, operate their services and prevent fraud. The app does not request GPS location permission.</p>
+    <p>See <a href="https://policies.google.com/privacy">Google’s privacy policy</a> and <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity’s privacy policy</a>. Where applicable, Google’s User Messaging Platform provides privacy messages and manages your choices.</p>
+    <p>Google Play processes the optional one-time Pro purchase. The app checks product identifiers, purchase status and purchase tokens with Google Play to unlock, restore and acknowledge purchases. It can recheck purchases in the background if acknowledgement is outstanding. We do not receive your card details. Pro removes in-app ads. Analytics and crash reporting have separate controls and purposes.</p>
+
+    <h2 id="choices">6. Your choices and rights</h2>
+    <p>Open <strong>Settings → Privacy &amp; Data</strong> in the app.</p>
     <ul>
-        <li><strong>IP Address:</strong> The public-facing Internet Protocol (IP) address of your device is collected to understand network topology.</li>
-        <li><strong>Performance Data:</strong> Speed, latency, jitter, and other network diagnostic metrics.</li>
+        <li><strong>App analytics</strong> lets you change your choice where the app offers it. You can also choose “No thanks” on the optional Home card. In regions with a privacy message, the available choices depend on that message.</li>
+        <li><strong>Ad and data preferences</strong> appears when Google requires a privacy options entry. Use it to review or change the choices available to you. You may still see ads after limiting personalization.</li>
+        <li><strong>Revoke Speed Test Consent</strong> resets your decision for future tests. It cannot undo earlier publication.</li>
     </ul>
+    <p>Depending on where you live, including the EEA, UK or California, you may have rights to access, correct, delete or obtain a copy of your information, restrict or object to processing, withdraw consent or complain to a privacy authority. Advertising disclosures may qualify as a sale or sharing under some laws. Use the available privacy options or contact us below to exercise applicable rights, including an opt-out request.</p>
 
-    <h3>Is this data private?</h3>
-    <p><strong>No.</strong> To support open Internet research, M-Lab <strong>publishes all test data publicly</strong> under a Creative Commons license. By running a test, you acknowledge that your IP address and test results will be included in M-Lab's public dataset.</p>
-    <p><strong>GDPR/Data Deletion Exception:</strong> Because M-Lab is a public scientific archive, test results (including IP addresses) are permanent. Once a test is completed, <strong>we cannot delete the data</strong> from M-Lab's dataset, even if you revoke your consent later. Revoking consent in the app will only prevent <em>future</em> tests from being shared.</p>
-    <p>For more details, review the <a href="https://www.measurementlab.net/privacy/" target="_blank" rel="noopener">M-Lab Privacy Policy</a>.</p>
+    <h2 id="delete-data">7. Retention and data deletion</h2>
+    <p>Clear the app’s storage in Android settings or uninstall it to remove local app data. Android backups may restore some preferences. Removing the app does not delete submitted reports, Google Play transactions or published M-Lab data.</p>
+    <p>We use support reports to handle requests and investigate issues. We remove feedback reports, including the submitted email address and any attached screenshot, after 10 days. This period applies to feedback reports. Separate email correspondence and provider records may have different retention periods. Google, Unity and M-Lab apply their own retention policies to the data they process.</p>
+    <p>To request access, correction or deletion of data we control, email <a href="mailto:neuracircuitdev@gmail.com">neuracircuitdev@gmail.com</a> with the app name and your request. For feedback, use the address you submitted and include the report ID or approximate date if available. Do not send passwords or payment information.</p>
+    <p>We may ask for enough information to verify the request and locate the record. Some records may need to be kept for legal or security reasons. We may be unable to link device-based analytics to an email address. For records controlled independently by a provider, contact that provider through the links above.</p>
 
-    <h2>2. Third-Party Data Processing</h2>
-    <p>The Application uses third-party services that may collect information used to identify you. This includes Device IDs (Advertising ID, Android ID), IP addresses, and crash logs.</p>
-    
-    <h3>Advertising Partners</h3>
-    <p>These services may serve personalized ads based on your interests. You can opt-out of personalized advertising via your device settings or the consent menu within the app.</p>
-    <ul>
-        <li>
-            <strong>AdMob (Google)</strong><br>
-            Collects identifiers and location data to improve ad relevance.<br>
-            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>
-        </li>
-        <li>
-            <strong>Unity Ads</strong><br>
-            Collects device IDs and IP addresses for ads and analytics.<br>
-            <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Unity Privacy Policy</a>
-        </li>
-        <li>
-            <strong>InMobi</strong><br>
-            Collects device information, location (inferred from IP), and interaction data to serve ads.<br>
-            <a href="https://www.inmobi.com/privacy-policy/" target="_blank" rel="noopener">InMobi Privacy Policy</a>
-        </li>
-    </ul>
+    <h2>8. Children’s privacy</h2>
+    <p>The app is not directed to children under 13. If you believe a child has provided personal information to us, please contact us so we can investigate.</p>
 
-    <h3>Analytics & Stability</h3>
-    <ul>
-        <li>
-            <strong>Google Analytics for Firebase</strong><br>
-            Used to analyze how users interact with the app (e.g., screens visited, buttons clicked). This data is anonymized.<br>
-            <a href="https://firebase.google.com/policies/analytics" target="_blank" rel="noopener">Firebase Analytics Policy</a>
-        </li>
-        <li>
-            <strong>Firebase Crashlytics</strong><br>
-            Collects crash reports, stack traces, and Installation UUIDs to help us fix bugs and improve app stability. This data helps us identify why the app may have crashed on your specific device model.<br>
-            <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy & Security</a>
-        </li>
-    </ul>
-
-    <h2>3. GDPR Rights (European Union & UK)</h2>
-    <p>If you are located in the EEA or UK, you have specific rights regarding your personal data:</p>
-    <ul>
-        <li><strong>Right to Access:</strong> You may request copies of your personal data.</li>
-        <li><strong>Right to Rectification:</strong> You may request that we correct any information you believe is inaccurate.</li>
-        <li><strong>Right to Erasure:</strong> You may request that we erase your personal data, under certain conditions. <em>Note: This does not apply to M-Lab public data as it is archived for scientific research.</em></li>
-        <li><strong>Right to Restrict Processing:</strong> You have the right to request that we restrict the processing of your personal data.</li>
-        <li><strong>Right to Withdraw Consent:</strong> You can withdraw your consent for personalized ads at any time via the app settings.</li>
-    </ul>
-    <p>To exercise these rights, please contact us at the email provided below.</p>
-
-    <h2>4. California Privacy Rights (CCPA/CPRA)</h2>
-    <p>If you are a California resident, you have the right to:</p>
-    <ul>
-        <li>Know what personal data is being collected about you.</li>
-        <li>Request deletion of your personal data.</li>
-        <li><strong>Opt-out of the "Sale" of Personal Data:</strong> While we do not sell your personal data for money, allowing advertising networks (AdMob, Unity, InMobi) to collect data for personalized ads may be considered a "sale" or "sharing" under California law. You may opt out of this via your device settings (Settings > Privacy > Ads > Delete Advertising ID).</li>
-    </ul>
-
-    <h2>5. Location Data</h2>
-    <p>The Application does not request precise GPS location permissions (ACCESS_FINE_LOCATION). However:</p>
-    <ul>
-        <li><strong>M-Lab</strong> uses your IP address to infer your approximate location for network research.</li>
-        <li><strong>Ad Networks (AdMob, Unity, InMobi)</strong> use your IP address to serve location-relevant advertisements (e.g., ads for stores in your city).</li>
-    </ul>
-
-    <h2>6. Children’s Privacy</h2>
-    <p>These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13. In the case of AdMob, Unity, and InMobi, we flag requests as "not directed to children" where applicable. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to do the necessary actions.</p>
-
-    <h2>7. Changes to This Privacy Policy</h2>
-    <p>We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page.</p>
-
-    <h2>8. Data Retention and Deletion</h2>
-    <p>We retain your information only as long as necessary to provide our services and fulfill the purposes described in this policy. The Application stores preferences on your device, including your speed test consent and whether you enabled the “Notify on Boot” reminder.</p>
-    <ul>
-        <li><strong>To delete your local app data:</strong> You can clear the app’s storage or uninstall it from your device settings. Neither action removes speed test data already published by M-Lab.</li>
-        <li><strong>To request deletion of analytics or ad data:</strong> Please contact us directly at <strong>neuracircuitdev@gmail.com</strong>, and we will process the deletion of any device-specific identifiers stored in our Firebase database.</li>
-    </ul>
-
-    <h2>9. Contact Us</h2>
-    <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at <strong>neuracircuitdev@gmail.com</strong>.</p>
+    <h2>9. Updates and contact</h2>
+    <p>We will post changes here with a revised date. For privacy questions, contact Krishnaprasanth D V at <a href="mailto:neuracircuitdev@gmail.com">neuracircuitdev@gmail.com</a>.</p>
 </div>
 
 </body>
